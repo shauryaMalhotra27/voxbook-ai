@@ -1,0 +1,45 @@
+# Python environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node & Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+.eslintcache
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Local SQLite database & uploads
+/backend/data/
+/backend/storage/
+/backend/uploads/
+*.db
+*.sqlite
+*.sqlite3
+
+# Tests & logs
+test-results/
+playwright-report/
+blob-report/
+coverage/
+*.log
+npm-debug.log*
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
